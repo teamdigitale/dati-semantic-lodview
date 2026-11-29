@@ -116,3 +116,20 @@ hgroup h2 {
 .bottomFooter:hover {
     color: #0bd9d2 !important;
 }
+
+/* ============================================================ */
+/* RDF PROPERTY SUFFIXES                                        */
+/* ============================================================ */
+div#directs label a span,
+div#bnodes label a span,
+div#inverses label a span,
+div#inverses .c1 a span,
+.c1 a span {
+    font-weight: 600 !important;
+    color: #212121 !important;
+}
+
+/* Keep white text inside #abstract */
+#abstract label a span {
+    color: inherit !important;
+}
